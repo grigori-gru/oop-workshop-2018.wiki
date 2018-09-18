@@ -5,6 +5,9 @@
 * https://github.com/ndwhat/workshop
 * https://github.com/Vyacheslav-Lapin/oop-hexlet-workshop
 
+# TS
+* https://github.com/antonshwab/oop-workshop
+
 # JS
 * https://github.com/mimikria96
 * https://github.com/greybutton/ood2-workshop
